@@ -4,7 +4,7 @@
 This library is available at [Github repository][Github_DigitalInputWithDelay] and [PlatformIO registry][PlatformIO_DigitalInputWithDelay].
 
 ## Description
-DigitalInputWithDelay is a C++ library for Arduino that provides a single class of the same name.
+DigitalInputWithDelay is a C++ library for Arduino that provides a single class of the same name.\
 It reads a digital input and delays its state changes by configurable durations, with independent delay times for ON and OFF transitions. This is useful for debouncing mechanical switches and filtering unstable signal transitions. The configuration of the MCU pin is done in the constructor of the class.
 
 ## Usage
@@ -50,7 +50,7 @@ pInput->Reset ();
 ```
 
 ## Dependencies
-Arduino.
+- Arduino
 
 ## Notices
 
@@ -60,8 +60,8 @@ If you are looking for debouncing a digital signal, that does not come from a di
 
 ### Updates
 
-The github repsitory (link above) may contain newer versions of the library and/or enhancements and corrections in the README.
-Code changes will be published on the PlatformIO registry soon after, but other types of changes may appear delayed because creating a new version number --which is requires for every publication-- is pointless if only the README or other non-code-related files are changed.
+The github repsitory (link above) may contain newer versions of the library and/or enhancements and corrections in the README.\
+Code changes will be published in the PlatformIO registry soon after, but other types of changes may appear delayed because creating a new version number --which is requires for every publication-- is pointless if only the README or other non-code-related files are changed.
 
 
 
