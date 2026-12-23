@@ -1,6 +1,6 @@
 {
   "name": "DigitalInputWithDelay",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Debouncing for signals from digital inputs like electrical push buttons.",
   "keywords": ["Arduino", "input", "digital input", "delay", "debounce"],
   "repository": {
@@ -17,8 +17,7 @@
   "frameworks": "arduino",
   "platforms": "atmelavr",
   "headers": "DigitalInputWithDelay.h",
-  "dependencies":
-  {
+  "dependencies": {
     "tobiasknauss/SignalWithDelay": "^0.3.0"
   }
 }
